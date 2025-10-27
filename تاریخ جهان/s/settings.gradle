@@ -1,0 +1,3 @@
+rootProject.name = 'تاریخ جهان'
+
+include 'app'

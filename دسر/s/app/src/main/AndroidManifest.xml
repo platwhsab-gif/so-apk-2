@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="9"
+    android:versionName="1.6"
+    android:installLocation="internalOnly"
+    package="esfand.dessert">
+    <uses-sdk
+        android:minSdkVersion="4"
+        android:targetSdkVersion="14"/>
+    <supports-screens
+        android:anyDensity="true"
+        android:smallScreens="true"
+        android:normalScreens="true"
+        android:largeScreens="true"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <application
+        android:label="دسر"
+        android:icon="@drawable/icon">
+        <activity
+            android:theme="@android:style/Theme.Dialog"
+            android:name="ir.adad.AdadActivity"/>
+        <meta-data
+            android:name="ir.adad.token"
+            android:value="1e38016418a94d4ea4deb4dd3c240727"/>
+        <meta-data
+            android:name="ir.adad.test_mode"
+            android:value="false"/>
+        <activity
+            android:label="دسر"
+            android:name="esfand.dessert.main"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="دسر"
+            android:name="esfand.dessert.content"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="دسر"
+            android:name="esfand.dessert.favorite"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="دسر"
+            android:name="esfand.dessert.fehrest"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="دسر"
+            android:name="esfand.dessert.search"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="دسر"
+            android:name="esfand.dessert.setting"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="دسر"
+            android:name="esfand.dessert.info"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="دسر"
+            android:name="esfand.dessert.reference"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="دسر"
+            android:name="esfand.dessert.splash"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+    </application>
+</manifest>

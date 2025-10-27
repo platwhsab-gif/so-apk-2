@@ -1,0 +1,10 @@
+package com.google.android.gms.internal.ads;
+
+import org.json.JSONObject;
+
+/* loaded from: classes.dex */
+public interface zzve {
+    void a(String str);
+
+    void q(String str, JSONObject jSONObject);
+}

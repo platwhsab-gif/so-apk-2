@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="4"
+    android:versionName="1.2"
+    android:installLocation="internalOnly"
+    package="com.Khastegari">
+    <uses-sdk
+        android:minSdkVersion="4"
+        android:targetSdkVersion="14"/>
+    <supports-screens
+        android:anyDensity="true"
+        android:smallScreens="true"
+        android:normalScreens="true"
+        android:largeScreens="true"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <application
+        android:label="خواستگاری"
+        android:icon="@drawable/icon"
+        android:name="anywheresoftware.b4a.objects.ParseObjectWrapper.ParseApplication">
+        <activity
+            android:theme="@android:style/Theme.Dialog"
+            android:name="ir.adad.AdadActivity"/>
+        <meta-data
+            android:name="ir.adad.token"
+            android:value="6ab12a4ef1e64f9097441cc57bbc4d2e"/>
+        <meta-data
+            android:name="ir.adad.test_mode"
+            android:value="false"/>
+        <service android:name="com.parse.PushService"/>
+        <receiver android:name="com.parse.ParseBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.USER_PRESENT"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            android:label="خواستگاری"
+            android:name="com.Khastegari.main"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="خواستگاری"
+            android:name="com.Khastegari.content"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="خواستگاری"
+            android:name="com.Khastegari.info"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="خواستگاری"
+            android:name="com.Khastegari.reference"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="خواستگاری"
+            android:name="com.Khastegari.set_font"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="خواستگاری"
+            android:name="com.Khastegari.splash"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="خواستگاری"
+            android:name="com.Khastegari.search"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="خواستگاری"
+            android:name="com.Khastegari.favor"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="خواستگاری"
+            android:name="com.Khastegari.notification"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"
+            android:noHistory="true"/>
+    </application>
+</manifest>

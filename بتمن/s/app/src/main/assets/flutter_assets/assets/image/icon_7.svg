@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="120" height="120" viewBox="0 0 120 120" xml:space="preserve">
+<desc>Created with Fabric.js 2.0.1</desc>
+<defs>
+</defs>
+<g transform="translate(60 60) scale(0.23 0.23)" style="">
+	<path id="Capa_1" d="M 464 64 v 416 H 80 c -17.672 0 -32 -14.312 -32 -32 s 14.328 -32 32 -32 h 352 V 0 H 80 C 44.656 0 16 28.656 16 64 v 384 c 0 35.344 28.656 64 64 64 h 416 V 64 H 464 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;" transform="translate(0 0) translate(-256, -256) " stroke-linecap="round" />
+</g>
+</svg>

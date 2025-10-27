@@ -1,0 +1,12 @@
+package com.Khastegari.designerscripts;
+
+import anywheresoftware.b4a.keywords.LayoutBuilder;
+import java.util.LinkedHashMap;
+
+/* loaded from: classes.dex */
+public class LS_l_set_font {
+    public static void LS_general(LinkedHashMap<String, LayoutBuilder.ViewWrapperAndAnchor> linkedHashMap, int i, int i2, float f) {
+        LayoutBuilder.setScaleRate(0.3d);
+        LayoutBuilder.scaleAll(linkedHashMap);
+    }
+}

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="3"
+    android:versionName=""
+    android:installLocation="internalOnly"
+    package="ir.Radan.MetaP"
+    platformBuildVersionCode="23"
+    platformBuildVersionName="6.0-2704002">
+    <uses-sdk
+        android:minSdkVersion="16"
+        android:targetSdkVersion="23"/>
+    <supports-screens
+        android:anyDensity="true"
+        android:smallScreens="true"
+        android:normalScreens="true"
+        android:largeScreens="true"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <application
+        android:theme="@style/MyAppTheme"
+        android:label="اسرار متافیزیک"
+        android:icon="@drawable/icon">
+        <activity
+            android:label="اسرار متافیزیک"
+            android:name="ir.Radan.MetaP.main"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:name="ir.Radan.MetaP.starter"/>
+        <receiver android:name="ir.Radan.MetaP.starter.starter_BR"/>
+        <activity
+            android:label="اسرار متافیزیک"
+            android:name="ir.Radan.MetaP.list"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="اسرار متافیزیک"
+            android:name="ir.Radan.MetaP.content"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="اسرار متافیزیک"
+            android:name="ir.Radan.MetaP.list2"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="اسرار متافیزیک"
+            android:name="ir.Radan.MetaP.list3"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <service android:name="b4a.example.httputils2service"/>
+        <receiver android:name="b4a.example.httputils2service.httputils2service_BR"/>
+    </application>
+</manifest>

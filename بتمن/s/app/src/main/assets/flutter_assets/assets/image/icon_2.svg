@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="120" height="120" viewBox="0 0 120 120" xml:space="preserve">
+<desc>Created with Fabric.js 2.0.1</desc>
+<defs>
+</defs>
+<g transform="translate(60 60) scale(0.27 0.27)" style="">
+	<path id="Capa_1" d="M 421.376 46.336 H 17.92 C 8.192 46.336 0 54.528 0 64.256 V 375.04 c 0 9.728 8.192 17.92 17.92 17.92 h 403.456 c 9.728 0 17.92 -8.192 17.92 -17.92 V 64.256 C 439.296 54.016 431.616 46.336 421.376 46.336 z M 403.456 260.864 l -73.216 -58.368 c -6.656 -5.12 -16.384 -5.12 -23.04 0.512 l -82.432 71.68 l -109.056 -122.88 c -3.584 -3.584 -8.704 -6.144 -13.824 -6.144 s -9.728 2.048 -13.312 5.632 L 35.84 208.64 V 82.176 h 367.616 V 260.864 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" transform="translate(0 0) translate(-219.64800000000002, -219.64800000000002) " stroke-linecap="round" />
+	<path id="Capa_1" d="M 219.648 92.928 c -32.256 0 -58.88 26.624 -58.88 58.88 c 0 32.256 26.112 58.88 58.88 58.88 s 58.88 -26.624 58.88 -58.88 C 278.528 119.04 251.904 92.928 219.648 92.928 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" transform="translate(0 -67.84) translate(-219.64800000000002, -151.808) " stroke-linecap="round" />
+</g>
+</svg>

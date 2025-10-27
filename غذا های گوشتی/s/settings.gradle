@@ -1,0 +1,3 @@
+rootProject.name = 'غذاهای گوشتی'
+
+include 'app'

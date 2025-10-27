@@ -1,0 +1,3 @@
+rootProject.name = 'غذاهای کم ضرر'
+
+include 'app'

@@ -1,0 +1,3 @@
+rootProject.name = 'بستنی'
+
+include 'app'

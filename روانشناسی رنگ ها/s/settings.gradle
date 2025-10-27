@@ -1,0 +1,3 @@
+rootProject.name = 'روانشناسی رنگ ها'
+
+include 'app'

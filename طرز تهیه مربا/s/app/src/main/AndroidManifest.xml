@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="3"
+    android:versionName="1.2"
+    android:installLocation="internalOnly"
+    package="com.TarzTahieMoraba">
+    <uses-sdk
+        android:minSdkVersion="4"
+        android:targetSdkVersion="14"/>
+    <supports-screens
+        android:anyDensity="true"
+        android:smallScreens="true"
+        android:normalScreens="true"
+        android:largeScreens="true"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <application
+        android:label="طرز تهیه مربا"
+        android:icon="@drawable/icon">
+        <activity
+            android:theme="@android:style/Theme.Dialog"
+            android:name="ir.adad.AdadActivity"/>
+        <meta-data
+            android:name="ir.adad.token"
+            android:value="459e1086c641496190a396269e7cb738"/>
+        <meta-data
+            android:name="ir.adad.test_mode"
+            android:value="false"/>
+        <activity
+            android:label="طرز تهیه مربا"
+            android:name="com.TarzTahieMoraba.main"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="طرز تهیه مربا"
+            android:name="com.TarzTahieMoraba.content"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="طرز تهیه مربا"
+            android:name="com.TarzTahieMoraba.info"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="طرز تهیه مربا"
+            android:name="com.TarzTahieMoraba.reference"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="طرز تهیه مربا"
+            android:name="com.TarzTahieMoraba.set_font"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="طرز تهیه مربا"
+            android:name="com.TarzTahieMoraba.splash"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="طرز تهیه مربا"
+            android:name="com.TarzTahieMoraba.search"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="طرز تهیه مربا"
+            android:name="com.TarzTahieMoraba.favor"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+    </application>
+</manifest>

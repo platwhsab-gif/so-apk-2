@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tapsell_nativead_cta_view"
+    android:padding="0dp"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ir.tapsell.sdk.nativeads.views.RatioImageView
+        android:id="@+id/tapsell_nativead_banner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="Banner"
+        app:aspect_ratio="0.5625"
+        app:aspect_style="fixed_width"/>
+</FrameLayout>

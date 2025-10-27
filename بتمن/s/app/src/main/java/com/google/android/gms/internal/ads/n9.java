@@ -1,0 +1,15 @@
+package com.google.android.gms.internal.ads;
+
+import java.io.PrintWriter;
+
+/* loaded from: classes.dex */
+abstract class n9 {
+
+    /* renamed from: a, reason: collision with root package name */
+    private static final Throwable[] f6939a = new Throwable[0];
+
+    n9() {
+    }
+
+    public abstract void a(Throwable th, PrintWriter printWriter);
+}

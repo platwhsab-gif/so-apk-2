@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="8"
+    android:versionName="1.5"
+    android:installLocation="internalOnly"
+    package="com.esfand.bastani">
+    <uses-sdk
+        android:minSdkVersion="4"
+        android:targetSdkVersion="14"/>
+    <supports-screens
+        android:anyDensity="true"
+        android:smallScreens="true"
+        android:normalScreens="true"
+        android:largeScreens="true"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <application
+        android:label="بستنی"
+        android:icon="@drawable/icon">
+        <activity
+            android:theme="@android:style/Theme.Dialog"
+            android:name="ir.adad.AdadActivity"/>
+        <meta-data
+            android:name="ir.adad.token"
+            android:value="b688e344479640468e8bc5f763b7ccef"/>
+        <meta-data
+            android:name="ir.adad.test_mode"
+            android:value="false"/>
+        <activity
+            android:label="بستنی"
+            android:name="com.esfand.bastani.main"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="بستنی"
+            android:name="com.esfand.bastani.content"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="بستنی"
+            android:name="com.esfand.bastani.favorite"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="بستنی"
+            android:name="com.esfand.bastani.fehrest"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="بستنی"
+            android:name="com.esfand.bastani.search"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="بستنی"
+            android:name="com.esfand.bastani.setting"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="بستنی"
+            android:name="com.esfand.bastani.info"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="بستنی"
+            android:name="com.esfand.bastani.reference"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="بستنی"
+            android:name="com.esfand.bastani.splash"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+    </application>
+</manifest>

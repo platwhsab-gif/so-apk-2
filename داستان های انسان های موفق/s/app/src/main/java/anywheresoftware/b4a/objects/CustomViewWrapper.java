@@ -1,0 +1,90 @@
+package anywheresoftware.b4a.objects;
+
+import android.content.Context;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.TextView;
+import anywheresoftware.b4a.B4AClass;
+import anywheresoftware.b4a.BA;
+import anywheresoftware.b4a.BALayout;
+import anywheresoftware.b4a.DynamicBuilder;
+import anywheresoftware.b4a.keywords.Common;
+import anywheresoftware.b4a.keywords.LayoutBuilder;
+import anywheresoftware.b4a.objects.collections.Map;
+import java.lang.reflect.InvocationTargetException;
+import java.util.HashMap;
+
+@BA.Hide
+/* loaded from: classes.dex */
+public class CustomViewWrapper extends ViewWrapper<BALayout> implements LayoutBuilder.DesignerTextSizeMethod {
+    public Object customObject;
+    private String eventName;
+    public HashMap<String, Object> props;
+
+    @Override // anywheresoftware.b4a.objects.ViewWrapper
+    @BA.Hide
+    public void innerInitialize(BA ba, String eventName, boolean keepOldObject) {
+        this.ba = ba;
+        this.eventName = eventName;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public void AfterDesignerScript() throws IllegalAccessException, NoSuchMethodException, ClassNotFoundException, SecurityException, IllegalArgumentException, InvocationTargetException {
+        Class<?> c = this.customObject.getClass();
+        boolean userClass = this.customObject instanceof B4AClass;
+        Map m = new Map();
+        m.Initialize();
+        m.Put("defaultcolor", Integer.valueOf(ViewWrapper.defaultColor));
+        PanelWrapper pw = new PanelWrapper();
+        pw.setObject((ViewGroup) getObject());
+        LabelWrapper lw = new LabelWrapper();
+        lw.setObject((TextView) getTag());
+        lw.setTextSize(((Float) this.props.get("fontsize")).floatValue());
+        pw.setTag(this.props.get("tag"));
+        if (userClass) {
+            m.Put("activity", this.ba.vg);
+        }
+        if (BA.shellMode && userClass) {
+            this.ba.raiseEvent2(null, true, "CREATE_CUSTOM_VIEW", true, this.customObject, this.ba, this.ba.activity.getClass(), this.eventName, pw, lw, m);
+            return;
+        }
+        c.getMethod("_initialize", BA.class, Object.class, String.class).invoke(this.customObject, this.ba, this.ba.activity.getClass(), this.eventName);
+        if (userClass) {
+            B4AClass bc = (B4AClass) this.customObject;
+            bc.getBA().raiseEvent2(null, true, "designercreateview", true, pw, lw, m);
+        } else {
+            ((Common.DesignerCustomView) this.customObject).DesignerCreateView(pw, lw, m);
+        }
+    }
+
+    @Override // anywheresoftware.b4a.keywords.LayoutBuilder.DesignerTextSizeMethod
+    public float getTextSize() {
+        return ((Float) this.props.get("fontsize")).floatValue();
+    }
+
+    @Override // anywheresoftware.b4a.keywords.LayoutBuilder.DesignerTextSizeMethod
+    public void setTextSize(float TextSize) {
+        this.props.put("fontsize", Float.valueOf(TextSize));
+    }
+
+    @BA.Hide
+    public static View build(Object prev, HashMap<String, Object> props, boolean designer, Object tag) throws Exception {
+        if (prev == null) {
+            prev = ViewWrapper.buildNativeView((Context) tag, BALayout.class, props, designer);
+        }
+        ViewGroup v = (ViewGroup) ViewWrapper.build(prev, props, designer);
+        HashMap<String, Object> drawProps = (HashMap) props.get("drawable");
+        Drawable d = (Drawable) DynamicBuilder.build(prev, drawProps, designer, null);
+        if (d != null) {
+            v.setBackgroundDrawable(d);
+        }
+        TextView label = (TextView) TextViewWrapper.build(ViewWrapper.buildNativeView((Context) tag, TextView.class, props, designer), props, designer);
+        v.setTag(label);
+        if (designer) {
+            v.removeAllViews();
+            v.addView(label, new BALayout.LayoutParams(0, 0, -1, -1));
+        }
+        return v;
+    }
+}

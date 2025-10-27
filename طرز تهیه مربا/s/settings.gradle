@@ -1,0 +1,3 @@
+rootProject.name = 'طرز تهیه مربا'
+
+include 'app'

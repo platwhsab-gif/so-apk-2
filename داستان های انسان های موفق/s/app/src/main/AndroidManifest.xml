@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="2"
+    android:versionName="1.1"
+    android:installLocation="preferExternal"
+    package="com.AsiaDastanEnsanhayeMovafagh">
+    <uses-sdk
+        android:minSdkVersion="4"
+        android:targetSdkVersion="14"/>
+    <supports-screens
+        android:anyDensity="true"
+        android:smallScreens="true"
+        android:normalScreens="true"
+        android:largeScreens="true"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <application
+        android:label="داستان انسانهای موفق"
+        android:icon="@drawable/icon">
+        <activity
+            android:theme="@android:style/Theme.Dialog"
+            android:name="ir.adad.AdadActivity"/>
+        <meta-data
+            android:name="ir.adad.token"
+            android:value="0ca376a4cf8742f7b8776c89fab5548f"/>
+        <meta-data
+            android:name="ir.adad.test_mode"
+            android:value="false"/>
+        <activity
+            android:label="داستان انسانهای موفق"
+            android:name="com.AsiaDastanEnsanhayeMovafagh.main"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="داستان انسانهای موفق"
+            android:name="com.AsiaDastanEnsanhayeMovafagh.content"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="داستان انسانهای موفق"
+            android:name="com.AsiaDastanEnsanhayeMovafagh.info"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="داستان انسانهای موفق"
+            android:name="com.AsiaDastanEnsanhayeMovafagh.reference"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="داستان انسانهای موفق"
+            android:name="com.AsiaDastanEnsanhayeMovafagh.set_font"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="داستان انسانهای موفق"
+            android:name="com.AsiaDastanEnsanhayeMovafagh.splash"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+    </application>
+</manifest>

@@ -1,0 +1,3 @@
+rootProject.name = 'طرز تهیه انواع پلو'
+
+include 'app'

@@ -1,0 +1,162 @@
+Manifest-Version: 1.0
+Created-By: 1.8.0-ea (Oracle Corporation)
+
+Name: res/drawable/logo1.png
+SHA1-Digest: 3ckxsz6houAAFT7yS9qMouEYRYQ=
+
+Name: assets/main_favor.png
+SHA1-Digest: 68onqjdzbT50eXuNvhFyrGCYObo=
+
+Name: assets/moarefi.png
+SHA1-Digest: aGhQshqplxm1raMF8Gm09Va9578=
+
+Name: assets/photo_upload.png
+SHA1-Digest: QKDrd6CnsjFP3y3e/0W5ZFfQB/E=
+
+Name: .classpath
+SHA1-Digest: z2hG5Oydj4dlqEZR3QZFkFm4Iwg=
+
+Name: assets/header_menu1.png
+SHA1-Digest: fj6zaN/W+Tu+h9d4zkQ3EgA14B0=
+
+Name: assets/book1.db
+SHA1-Digest: B76VpVCuUc7CNJdbecj0z4+TSkA=
+
+Name: assets/save.png
+SHA1-Digest: Q5PRX6YpjLgZSzj7j0QfTPClDHg=
+
+Name: assets/share.png
+SHA1-Digest: vwJWYTBUX+ezcSt3pEBOoXzGRng=
+
+Name: assets/fehrest.png
+SHA1-Digest: zXjs5UfEgGph9cswtX1HO0iKyYM=
+
+Name: assets/edame.png
+SHA1-Digest: HkLYXhGkhU/pIGjXN/saIY0sGYU=
+
+Name: assets/arial.ttf
+SHA1-Digest: BW0grFa+dtB2SAwsq1OBH++5G3M=
+
+Name: res/drawable/label_bg.9.png
+SHA1-Digest: Cid0Jjpzskv1TZkW/QStv2al11I=
+
+Name: assets/emtiaz.png
+SHA1-Digest: Len5Y1jEHO+oaJqLhNn+MhPWuoQ=
+
+Name: assets/search_fehrest.png
+SHA1-Digest: BSFRiM2jdZhktN7VRJBFLpj6ank=
+
+Name: assets/right_page.png
+SHA1-Digest: yVER+PVy+YjtO7CRm1u4W2S4+aA=
+
+Name: assets/esfand11.png
+SHA1-Digest: mwU1BbHe/yGZVduf2eGDAhVmR2I=
+
+Name: assets/default.png
+SHA1-Digest: mH2YaoZ4JJbVRFynAR5SKo0KNi0=
+
+Name: assets/other.png
+SHA1-Digest: Nzb8OukgJLlmm8XV+eojg43XjBY=
+
+Name: assets/512.png
+SHA1-Digest: DJlKObKshpVqkvB1UTSKR353LHg=
+
+Name: assets/bardiya.ttf
+SHA1-Digest: ylSpumeDoWb3Fk/f/6MxmHQfszk=
+
+Name: assets/content.bal
+SHA1-Digest: o5hz6zXIOLcIPk6NEOqaxGplCp4=
+
+Name: assets/zoom_in.png
+SHA1-Digest: TfWgHRMkEn6fgt6ySsIylIP3xcg=
+
+Name: assets/zar.ttf
+SHA1-Digest: TzpM9h61XeR9wJW+lZ7bTmqQK5Y=
+
+Name: assets/info.bal
+SHA1-Digest: Oi8ePuiOobY2rfncFdZS/CssNDY=
+
+Name: res/drawable/pnl_search.9.png
+SHA1-Digest: 8WZdkF7SW8Z08ZhpjjizfbPXSz4=
+
+Name: assets/reference.bal
+SHA1-Digest: 3vd/EwZw3LLb6X1IZd1Wbgbxujs=
+
+Name: assets/setting.png
+SHA1-Digest: b2OJVxea3B4XF98VYg09RBVYSmY=
+
+Name: assets/main_setting.png
+SHA1-Digest: v6WCVnQno7Wfl80K/ll+2/Ew6N0=
+
+Name: .project
+SHA1-Digest: PCdxLOME44zwchGi7xFFq5DvMOY=
+
+Name: assets/left_page.png
+SHA1-Digest: 7V1xqNk0LwRdf9HJmCtppc//Sxw=
+
+Name: res/layout/adad.xml
+SHA1-Digest: k+98TlvvpwTeah54mnRkfygDlcE=
+
+Name: resources.arsc
+SHA1-Digest: 6NHtMdtX3/c6Ro8ZddMYBdAkDZg=
+
+Name: assets/favor.png
+SHA1-Digest: XhMaTPBFoYdz/7gfaPhhvTIm5eo=
+
+Name: AndroidManifest.xml
+SHA1-Digest: mGC0liRNZLPqnH1M+KFh0NTvVQA=
+
+Name: assets/sign.png
+SHA1-Digest: J+sFmgB5jcWICQaz9xe5PPcezyA=
+
+Name: assets/telegram-icon-1.png
+SHA1-Digest: Tu1ybB6Chsok80Pu7OwNdSYG0nc=
+
+Name: assets/esfand1.png
+SHA1-Digest: OmEBFt2WG1igu8spFM6KzNR73A4=
+
+Name: assets/zoom_out.png
+SHA1-Digest: +V6GqYeUi1qBJo5kpjE+ky6axu0=
+
+Name: assets/byekan.ttf
+SHA1-Digest: pT8Dw9yCj4sOFt+3ayaHQ9eNloE=
+
+Name: res/drawable/pnl_search1.9.png
+SHA1-Digest: EpdPKQXFH6PB+mXLz70M4uro2QE=
+
+Name: assets/cancel.png
+SHA1-Digest: +mBsYbw+z4nug2IvybxjP44hU5U=
+
+Name: assets/dastnevis.otf
+SHA1-Digest: 9g6ZZDKexwrph0DPxz/E9lxPPM4=
+
+Name: res/drawable/menu_bg1.9.png
+SHA1-Digest: Nm8eh++pmArbR6vxeJUaeJ+A+Fs=
+
+Name: assets/roya.ttf
+SHA1-Digest: +GYkjF7ZsbTSVE7vfQAXpMSh1RA=
+
+Name: assets/contentlayout.bal
+SHA1-Digest: 7JOTdWaVKYAb4iZnte58Lg9Tz+c=
+
+Name: classes.dex
+SHA1-Digest: KQZeUKX1jLZmBishSGiV4jyXNmY=
+
+Name: assets/splasssh.png
+SHA1-Digest: z7v1IDaiFQgzLSpfJ5FtG4NmtVw=
+
+Name: assets/info.png
+SHA1-Digest: B5M16rs1ekNTnTYOVNZXMDFXa/Q=
+
+Name: assets/source.png
+SHA1-Digest: PQ809llha6Gv4rJNl8Ah1GEdTvs=
+
+Name: assets/splash.bal
+SHA1-Digest: 7mkNUgN2wvmCyCg076M9pj0xpJs=
+
+Name: assets/header_menu2.png
+SHA1-Digest: 3TEoqBbVFx4+bGu7jMfKd/dGmDo=
+
+Name: res/drawable/icon.png
+SHA1-Digest: 37rA0ui6wTUjJ1EkwDZpUnZ/yjU=
+

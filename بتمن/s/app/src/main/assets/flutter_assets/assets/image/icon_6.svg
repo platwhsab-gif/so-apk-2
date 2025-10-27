@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="120" height="120" viewBox="0 0 120 120" xml:space="preserve">
+<desc>Created with Fabric.js 2.0.1</desc>
+<defs>
+</defs>
+<g transform="translate(60 60) scale(0.52 0.52)" style="">
+	<path id="Play" d="M 203.791 99.628 L 49.307 2.294 c -4.567 -2.719 -10.238 -2.266 -14.521 -2.266 c -17.132 0 -17.056 13.227 -17.056 16.578 v 198.94 c 0 2.833 -0.075 16.579 17.056 16.579 c 4.283 0 9.955 0.451 14.521 -2.267 l 154.483 -97.333 c 12.68 -7.545 10.489 -16.449 10.489 -16.449 S 216.471 107.172 203.791 99.628 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(255,255,255); fill-rule: evenodd; opacity: 1;" transform="translate(0 0) translate(-116.07683896932244, -116.07635202491267) " stroke-linecap="round" />
+</g>
+</svg>

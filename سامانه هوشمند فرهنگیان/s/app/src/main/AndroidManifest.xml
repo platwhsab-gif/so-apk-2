@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="3"
+    android:versionName="3.0.1"
+    android:installLocation="preferExternal"
+    package="saba.steacher.ir"
+    platformBuildVersionCode="24"
+    platformBuildVersionName="7">
+    <uses-sdk
+        android:minSdkVersion="14"
+        android:targetSdkVersion="21"/>
+    <uses-permission android:name="com.farsitel.bazaar.permission.PAY_THROUGH_BAZAAR"/>
+    <supports-screens
+        android:anyDensity="true"
+        android:smallScreens="true"
+        android:normalScreens="true"
+        android:largeScreens="true"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application
+        android:theme="@android:style/Theme.Holo.Light.NoActionBar.Fullscreen"
+        android:label="سامانه هوشمند فرهنگیان"
+        android:icon="@drawable/icon">
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.main"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:name="saba.steacher.ir.starter"/>
+        <receiver android:name="saba.steacher.ir.starter.starter_BR"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.home"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.homefree"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.zemnkhedmat"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.samane"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.fish"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.bank"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.eskanspinner"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.footballspinner"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.ordogahspinner"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.khanespinner"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p1"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.varzeshspinner"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p10"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.libreryspinner"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.nemonesoal"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.eskan"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p12"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.kashf"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.mataleb"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.search"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.call"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.fav"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p11"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.sanad"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.rayadars"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.eblagh"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.sandogh"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.bekfa"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.vam"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.zemn"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p7"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p8"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p9"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p3"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p5"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p2"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p4"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.p6"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.setting1"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:label="سامانه هوشمند فرهنگیان"
+            android:name="saba.steacher.ir.quizzemn"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="stateHidden"/>
+        <service android:name="anywheresoftware.b4a.samples.httputils2.httputils2service"/>
+        <receiver android:name="anywheresoftware.b4a.samples.httputils2.httputils2service.httputils2service_BR"/>
+    </application>
+</manifest>

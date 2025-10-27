@@ -1,0 +1,177 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_39 (Sun Microsystems Inc.)
+
+Name: res/drawable/logo1.png
+SHA1-Digest: vsQJkSN/P8YYYQIq2Sj5nMvZKC8=
+
+Name: assets/asia.png
+SHA1-Digest: E9IWXoF3u78E1lH5+b5TutSfmJk=
+
+Name: assets/menu_left.png
+SHA1-Digest: aUscDskFYbVFZMFxPqP4WSSqmhA=
+
+Name: assets/ras_add.png
+SHA1-Digest: Kv+ztGf6Yuj5I7ahiwvunLtgq1A=
+
+Name: res/drawable/edt_search.9.png
+SHA1-Digest: +aANGo+7LUDzDRryzFHjNdrbJko=
+
+Name: res/drawable/key_down.9.png
+SHA1-Digest: WslYDDECWvTupuEGibDlvAWGQS0=
+
+Name: assets/ras_delete.png
+SHA1-Digest: kvBhye1GvQOsXkSMWQvfKJspsXM=
+
+Name: .classpath
+SHA1-Digest: z2hG5Oydj4dlqEZR3QZFkFm4Iwg=
+
+Name: assets/dbbackup.db
+SHA1-Digest: EwlyO9Fyg9AtKfmPKkTZFuS0mvA=
+
+Name: assets/appbar.suitcase.png
+SHA1-Digest: MAPt6HgrXP/gfOz3TLY6p043G/s=
+
+Name: assets/text_font.png
+SHA1-Digest: FuIoYZc8dE2rUrpP4bTyZuw4hLs=
+
+Name: assets/set_font.bal
+SHA1-Digest: rWlG/6Nts6bbY0owiOrdLUxhRAM=
+
+Name: assets/512xx512.png
+SHA1-Digest: RBMr6CSI/wv2rsYvVUmK5nL+nRI=
+
+Name: res/drawable/bg_pnl.9.png
+SHA1-Digest: iXAQc9m/rjvtPyffFLeyoZsmHxY=
+
+Name: assets/arial.ttf
+SHA1-Digest: BW0grFa+dtB2SAwsq1OBH++5G3M=
+
+Name: assets/menu_button.png
+SHA1-Digest: rwjfDfRCuEby+h/pD8iEmUj9vlM=
+
+Name: assets/menu2.png
+SHA1-Digest: abs2y1q+K/uvr+2iTeAEf5sVM2k=
+
+Name: assets/shakhs - copy.png
+SHA1-Digest: ltDYO0v7Zz1t93DO0rDu1VVI+G8=
+
+Name: assets/menu.png
+SHA1-Digest: zV4L29RVH26fbhwNaE8ftGt6bls=
+
+Name: assets/other.png
+SHA1-Digest: t7U4AkkgVNGd90SG1sXx3A2BzDU=
+
+Name: assets/name.png
+SHA1-Digest: 49yeosSWNzN90Ee64FLwp6P/biM=
+
+Name: assets/bardiya.ttf
+SHA1-Digest: ylSpumeDoWb3Fk/f/6MxmHQfszk=
+
+Name: assets/content.bal
+SHA1-Digest: 7Ali0in1ZbFJYIv7q8je+NLcMd4=
+
+Name: res/drawable/key.9.png
+SHA1-Digest: 0yGZFYwEVNco1heM5VkjHtaDUKc=
+
+Name: assets/zar.ttf
+SHA1-Digest: TzpM9h61XeR9wJW+lZ7bTmqQK5Y=
+
+Name: assets/info.bal
+SHA1-Digest: UeXTlU9KyvSYB/h2J7kGokEYNvk=
+
+Name: assets/menu1.png
+SHA1-Digest: 5/D8YAjzNtf8sRkppzCUEvOFLLI=
+
+Name: assets/nazar.png
+SHA1-Digest: q/VkW+1YH0xGXVoorRVWabUNCng=
+
+Name: assets/reference.bal
+SHA1-Digest: Iz4gf8FNnoy6vrTOcOVMSaVsUxo=
+
+Name: assets/file.db
+SHA1-Digest: epPE6l03UAqyirRBV+hE+Xcm6AA=
+
+Name: assets/setting.png
+SHA1-Digest: zpQ5wtaIZJRafiqsdZyzEJ+i4ik=
+
+Name: assets/gardesh.png
+SHA1-Digest: c4M22ZgHZ1ixbugs6YGGbBSX81I=
+
+Name: assets/arrow_right1.png
+SHA1-Digest: 2/UPlYJKFO1l1VLv3VOkNej3K9U=
+
+Name: assets/shakhs.png
+SHA1-Digest: XFru++vvNWpCfgQTfOAPCL9g8m0=
+
+Name: assets/kharid.png
+SHA1-Digest: QQUzDGUgH2fvSTozFL9yNI1bVcg=
+
+Name: .project
+SHA1-Digest: PCdxLOME44zwchGi7xFFq5DvMOY=
+
+Name: assets/emtiazdahid.png
+SHA1-Digest: pnYjvRz4FKldcwslNV6LWMoi4ak=
+
+Name: assets/appbar.magnify.png
+SHA1-Digest: MmeKqVsxmXG+b10nq+h3hY+qY5Y=
+
+Name: res/layout/adad.xml
+SHA1-Digest: /oZkRdIUc6T5jv+izHsi3G8ZUHk=
+
+Name: resources.arsc
+SHA1-Digest: Ud68/mtuTnewLjle2pcax+Q0vqo=
+
+Name: AndroidManifest.xml
+SHA1-Digest: emtxUEejqAIKg4/Sr9P9aZakPlQ=
+
+Name: res/drawable/bg_dialog.9.png
+SHA1-Digest: QpOaIDdPg7c40A5bvPKb94GS/gs=
+
+Name: assets/logo1.png
+SHA1-Digest: g8c3dRf9dov2Po8h3Dev2Uzjw5Y=
+
+Name: assets/content_text.bal
+SHA1-Digest: htQ1WhlQcwlpHeyi9W9zFd+HSyM=
+
+Name: assets/arrow_left2.png
+SHA1-Digest: K5XD56zSTTe7OvL44CliAbSMnkY=
+
+Name: assets/arrow_right2.png
+SHA1-Digest: f5I/GJ6Igfni6NYbxAnaEy5UTNc=
+
+Name: res/drawable/handle.9.png
+SHA1-Digest: UyuBrHMz6tyGhyDMK6KOhk0gO3I=
+
+Name: assets/arrow_left1.png
+SHA1-Digest: Cn6QMaxAZrkJRImj5dIeLOK3Zd8=
+
+Name: assets/byekan.ttf
+SHA1-Digest: pT8Dw9yCj4sOFt+3ayaHQ9eNloE=
+
+Name: assets/dastnevis.otf
+SHA1-Digest: 9g6ZZDKexwrph0DPxz/E9lxPPM4=
+
+Name: assets/cancel.png
+SHA1-Digest: a2QnqQohifdoXhNx+yPUW0IN8bc=
+
+Name: assets/roya.ttf
+SHA1-Digest: +GYkjF7ZsbTSVE7vfQAXpMSh1RA=
+
+Name: assets/firstpage.bal
+SHA1-Digest: tEaVCN9uGQ2BG8CS8K7E8z6BHWA=
+
+Name: classes.dex
+SHA1-Digest: qiw6c+QVVd65X84LlCYbnICUKgw=
+
+Name: assets/info.png
+SHA1-Digest: I/qpsODbtB7XTVJIK6C9lPK+9sc=
+
+Name: assets/splash.bal
+SHA1-Digest: E/8xZ+ODSmsJKKQ0gS2OKAwK5Dg=
+
+Name: res/drawable/icon.png
+SHA1-Digest: PjDFGGM2t9tTT2MufLWgtRFf9dE=
+
+Name: res/drawable/left_shadow.9.png
+SHA1-Digest: ifwpaK4axCicX46BOUF3xieMzwU=
+

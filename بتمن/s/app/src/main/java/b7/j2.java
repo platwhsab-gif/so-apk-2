@@ -1,0 +1,38 @@
+package b7;
+
+import n6.g;
+
+/* loaded from: classes.dex */
+final class j2 implements g.b, g.c<j2> {
+
+    /* renamed from: g, reason: collision with root package name */
+    public static final j2 f2993g = new j2();
+
+    private j2() {
+    }
+
+    @Override // n6.g
+    public <R> R fold(R r8, u6.p<? super R, ? super g.b, ? extends R> pVar) {
+        return (R) g.b.a.a(this, r8, pVar);
+    }
+
+    @Override // n6.g.b, n6.g
+    public <E extends g.b> E get(g.c<E> cVar) {
+        return (E) g.b.a.b(this, cVar);
+    }
+
+    @Override // n6.g.b
+    public g.c<?> getKey() {
+        return this;
+    }
+
+    @Override // n6.g
+    public n6.g minusKey(g.c<?> cVar) {
+        return g.b.a.c(this, cVar);
+    }
+
+    @Override // n6.g
+    public n6.g plus(n6.g gVar) {
+        return g.b.a.d(this, gVar);
+    }
+}

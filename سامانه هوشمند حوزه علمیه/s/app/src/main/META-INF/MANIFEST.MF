@@ -1,0 +1,510 @@
+Manifest-Version: 1.0
+Created-By: 1.8.0_131 (Oracle Corporation)
+
+Name: assets/5-list.png
+SHA1-Digest: puht4hazBvtSioot5mdoNRyixo8=
+
+Name: assets/15.pdf
+SHA1-Digest: XRQaE5KE7Dl5oWd1y92Ffpk8eRQ=
+
+Name: assets/btn-wit.png
+SHA1-Digest: 8zUD5el01aSxOk857MKrZ3bhD2U=
+
+Name: assets/button p.png
+SHA1-Digest: 1zJRpBSIMGwHtNX0PQusx6zowaI=
+
+Name: assets/call.bal
+SHA1-Digest: B2mnoVPx0INweFtZyMdA6tOouM0=
+
+Name: assets/menu samane.jpg
+SHA1-Digest: lr71eTFjgc7qnKQSjiy66KZ+fdA=
+
+Name: assets/menu.jpg
+SHA1-Digest: FXkzW6aGhlryowjyavBQLn2n50w=
+
+Name: assets/4.pdf
+SHA1-Digest: mwPxgO4YtQdm15zD8Jx9/rY2jbs=
+
+Name: assets/lwebview.bal
+SHA1-Digest: 8A7OfZwApJE/tlrNXuxmWBhtvNU=
+
+Name: project.properties
+SHA1-Digest: lVCaPg/s1/xoSBG04bY7J2dT4L4=
+
+Name: assets/menu bank 4.jpg
+SHA1-Digest: aJ1wcbyLVlFev+ZzQ1VS3zcEdZg=
+
+Name: assets/4-share.png
+SHA1-Digest: m9ZTmcklwxlo6R/yHW2icdMhFzM=
+
+Name: assets/4-favorites.png
+SHA1-Digest: lV6Yf6usV7vef+XpYxuwiT3B7IE=
+
+Name: assets/button.png
+SHA1-Digest: zZ0Dn5MP3Pq+sk9aT1TeSSWpJcc=
+
+Name: res/anim/file1.xml
+SHA1-Digest: OjyuhIDRuDx69KtF8DAjNmH8kx8=
+
+Name: assets/4-home1.png
+SHA1-Digest: bBnphxbKYkjnECWupVrVW0XmPSE=
+
+Name: assets/lmain.bal
+SHA1-Digest: 7+RR4a23fDGLaNDkkTlsfWP4ngM=
+
+Name: bin/library.jar
+SHA1-Digest: ISWFMHwSaqO6FN3ghXECYtKGfHY=
+
+Name: assets/1.png
+SHA1-Digest: 85Cm5BgdGjenTeThdCIoRtYR4HU=
+
+Name: assets/4-home.png
+SHA1-Digest: 16Y3GUfEUrzZ0Cu81fY5iJCxhGY=
+
+Name: assets/search fields.png
+SHA1-Digest: GdfaRF/iVJZJEBHoGMXUJR95kv8=
+
+Name: assets/2-favorites.png
+SHA1-Digest: DwwTQM/6owCMpu3YoHlZgfI9D+Y=
+
+Name: assets/2.pdf
+SHA1-Digest: uGkLMxmWjtiXzX9vHEOirTKXGfw=
+
+Name: assets/431.jpg
+SHA1-Digest: opZySy1QY0pAXD+giOshLpS8Gow=
+
+Name: assets/6.png
+SHA1-Digest: E84fyIWmWT5pYZATOrhYu2lZwuU=
+
+Name: assets/pic2.html
+SHA1-Digest: Tee6tFFfEQftBPbqNjmHCTBpk+c=
+
+Name: assets/frm2.bal
+SHA1-Digest: VEsdgofHp64lnCfXyNeBWY6XOl4=
+
+Name: res/layout/slidingmenumain.xml
+SHA1-Digest: m9LEQUY7rFH08mX++JMog6DOCE4=
+
+Name: assets/13.pdf
+SHA1-Digest: /Q0BDF2RgdgS9WA+gKDTXBeFgnY=
+
+Name: assets/exit.png
+SHA1-Digest: lNeVvl5JZv14eo4Ex0lFRpEweuQ=
+
+Name: libs/android-support-v4.jar
+SHA1-Digest: 2w8SLJnvn5Dbqz+tptGR8ogMu44=
+
+Name: assets/7-btn-wit.png
+SHA1-Digest: 8zUD5el01aSxOk857MKrZ3bhD2U=
+
+Name: .project
+SHA1-Digest: PCdxLOME44zwchGi7xFFq5DvMOY=
+
+Name: assets/lbanksoal.bal
+SHA1-Digest: oKzm5VbPsYsr30Vj45whuwz8Ld4=
+
+Name: assets/fav2.bal
+SHA1-Digest: VpDbQ7vVR9172JwSu7dtmUmhwYs=
+
+Name: assets/listbox-selection mode-128(1).png
+SHA1-Digest: uVg9CQak5lAMMhOpV4mWWgHXGOg=
+
+Name: assets/dbbookh.db
+SHA1-Digest: carVkd/FqchN1gK6uZQ98x07ynQ=
+
+Name: assets/msgbox4.png
+SHA1-Digest: /5SBVykFMSJSQ2u+Wavebpm1bS0=
+
+Name: lint.xml
+SHA1-Digest: naWXJJCxZOGxu67ebL2ajawyHhY=
+
+Name: LICENSE.txt
+SHA1-Digest: ESj4+REEup75jTfuplI6iI3Ppd4=
+
+Name: assets/8.png
+SHA1-Digest: XL5p4Vtw54EDCL6ZQT7duibAsoc=
+
+Name: resources.arsc
+SHA1-Digest: LQ3Pcx00N7dhtPqm8YZ6qbyTLy4=
+
+Name: assets/3-favorite.png
+SHA1-Digest: piLGJKamKHCDB+OXWpdgSw1f5cM=
+
+Name: assets/listbox-selection mode-128.png
+SHA1-Digest: DiBiAvuBBhxXzWPcKXcGP5koL58=
+
+Name: assets/10.pdf
+SHA1-Digest: PZ37eEfQaH8HTXL8QgxadkDKRME=
+
+Name: assets/lbook.bal
+SHA1-Digest: mzbrFAbFQradDqC28U4eDkG11lI=
+
+Name: AndroidManifest.xml
+SHA1-Digest: TGy13MazOPA13qZripHxq8sVjKQ=
+
+Name: assets/button play 2.png
+SHA1-Digest: 2K3UI2jVuhqmS+nupVxjLOLZ5d8=
+
+Name: assets/menu zemn.jpg
+SHA1-Digest: Iznp2xN/3PWYSGe0rmbv8EfLtXQ=
+
+Name: assets/2-exit.png
+SHA1-Digest: I48HzPG8dpr+BuLTjNtJXZJ0Sac=
+
+Name: assets/4.png
+SHA1-Digest: SEiWGvx4f88gOe4cXzdyVQAKhCM=
+
+Name: assets/men.png
+SHA1-Digest: 0fXOrZ6ZeRFWOGcpzq0JsZ/E3/o=
+
+Name: assets/3-search1.png
+SHA1-Digest: vtD+e+UGWZAijjgy4E60h/TILLc=
+
+Name: assets/pic1.html
+SHA1-Digest: RnAzaSOHg2BZeXlcbj3PClXvfUU=
+
+Name: pom.xml
+SHA1-Digest: IoaGXcGiM/8xSL2A1OJk+KRUVB0=
+
+Name: assets/1.pdf
+SHA1-Digest: rf9YvOASvuzH858XR9S865QGg2s=
+
+Name: assets/2-search1.png
+SHA1-Digest: 02oB2FHas917Y0clSzO907MXlAA=
+
+Name: assets/frm3.bal
+SHA1-Digest: pOMWZVSbOzQxpUAOnZl4WrZLQrE=
+
+Name: assets/19.pdf
+SHA1-Digest: Yt7OHAmnOCqxoh6p2Mgy3tZs8dc=
+
+Name: assets/menu p.jpg
+SHA1-Digest: wnLiwbIYOIoaUhouVAKfQp8Ylsg=
+
+Name: assets/41.png
+SHA1-Digest: RwFppttJMwTIfuX/jbP444eMImA=
+
+Name: assets/msgbox2.png
+SHA1-Digest: JR93g5Uz6ir0qAyr7Lotr93oj/E=
+
+Name: assets/msgboxd.png
+SHA1-Digest: dHvcaa5x/yeXzEXFx0eGvOTiDoo=
+
+Name: assets/6-list.png
+SHA1-Digest: puht4hazBvtSioot5mdoNRyixo8=
+
+Name: assets/lmaraje.bal
+SHA1-Digest: 41+mxABy3KJlcPCGWfUV45Ws8q0=
+
+Name: assets/17.pdf
+SHA1-Digest: EwPFpPXET9GM67BT5iDK3rPDziI=
+
+Name: assets/2-2.png
+SHA1-Digest: HdgJWPxY9UwUFgjnfuL78UEJiKM=
+
+Name: assets/2.png
+SHA1-Digest: DBEDYdfQ74hq58um6243ThG2bXU=
+
+Name: assets/3-favorite1.png
+SHA1-Digest: R2J76Xe1YhpdDp1f+36Fasq6Kqc=
+
+Name: assets/menu bank.jpg
+SHA1-Digest: C8ntxuuBItIh3vFzdV4IglUzpdw=
+
+Name: res/anim/file3.xml
+SHA1-Digest: Br8bJ+rs3ZhkDHFn5p1ruq3TuC0=
+
+Name: assets/2-setting1.png
+SHA1-Digest: 8peWINNWjQbUWtudHatuMxBNBCI=
+
+Name: bin/jarlist.cache
+SHA1-Digest: SIIWz369oVHSp2gZeoByFHUM72s=
+
+Name: assets/8.pdf
+SHA1-Digest: hlmkZoJ8T4tv3LVDRg9omLle3+Q=
+
+Name: assets/6-home1.png
+SHA1-Digest: bBnphxbKYkjnECWupVrVW0XmPSE=
+
+Name: assets/6.pdf
+SHA1-Digest: pv/paGGAbSf1Y0KOMeDUcZEOAgs=
+
+Name: assets/3-home1.png
+SHA1-Digest: bBnphxbKYkjnECWupVrVW0XmPSE=
+
+Name: assets/5-home.png
+SHA1-Digest: 16Y3GUfEUrzZ0Cu81fY5iJCxhGY=
+
+Name: assets/slide menu.jpg
+SHA1-Digest: C6EyoWMDIb+qwh9c87Mv+wt5nA0=
+
+Name: bin/AndroidManifest.xml
+SHA1-Digest: HeaElA8OcThISim8P4dHKt/uyxY=
+
+Name: assets/menu p1.jpg
+SHA1-Digest: LOTvWChZ3NdnzfdwMlubsCcMiFA=
+
+Name: assets/frm5.bal
+SHA1-Digest: F82qvED16uMZRyu7GWuGSFvvsuM=
+
+Name: assets/menu quiz.jpg
+SHA1-Digest: yi+zZXBelUKiCatYdgEhzV64WHw=
+
+Name: assets/6-search1.png
+SHA1-Digest: g6foZcRy4LMdd3eV8QmpCyb9wJA=
+
+Name: assets/byekan.ttf
+SHA1-Digest: +09fMn7L8BFJ/ulocrHyO2yxbss=
+
+Name: assets/3-fhrst.png
+SHA1-Digest: 1RguIdOFAbSud/nvpXcW9saRJ8s=
+
+Name: assets/menu bank 1.jpg
+SHA1-Digest: PnLrETlpP74HFBDihrgNcE99uTE=
+
+Name: library.iml
+SHA1-Digest: VEPIuHjwG5yOGO0QdVd8oi22iAk=
+
+Name: .classpath
+SHA1-Digest: gvnd4Cpj+FkzjOImkqg0ovRJzdY=
+
+Name: bin/R.txt
+SHA1-Digest: oaTOhcxU3Fi+ZkLhdlMsCZ/LoZg=
+
+Name: assets/lp.bal
+SHA1-Digest: gO1CeQzh0+ORr8//+CkM7YNE3f4=
+
+Name: assets/gold.png
+SHA1-Digest: t6lvrnN9mg63TmbVmzWiVRyMVsI=
+
+Name: assets/menu bank 3.jpg
+SHA1-Digest: Z7IPoqfPFoWgrjIzRspJ6M0pEKk=
+
+Name: assets/14.pdf
+SHA1-Digest: vW9n17u6mg6qoefKsQHgFldJoQc=
+
+Name: assets/2-about1.png
+SHA1-Digest: p4/yucm1PV7c9fuOrhX8uwmcyf4=
+
+Name: assets/icon.png
+SHA1-Digest: jLaJYl5qqgNaHD9wJKnhJo0zY24=
+
+Name: R.java
+SHA1-Digest: ccOdGsMN1EbHvyjf/8FravEepvg=
+
+Name: assets/lsamane.bal
+SHA1-Digest: T6h5FLwRWKME/uB305FzqTsJCsI=
+
+Name: assets/5.pdf
+SHA1-Digest: JKiQ+Rmxd0CL5PnoSXhKCiP3HMM=
+
+Name: assets/msgbox5.png
+SHA1-Digest: 3G1PdU2nvBYEZZurwdsNdxmnM8g=
+
+Name: assets/3-setting.png
+SHA1-Digest: kv2/HYiTDWH2PHp0TCsWnvcz1bU=
+
+Name: assets/button zemn.png
+SHA1-Digest: bhB873RmMmAzEymwcHbg/2IsIeg=
+
+Name: assets/btn-red.png
+SHA1-Digest: sluenLtMTEri+mYuDijIr6xf8J4=
+
+Name: assets/lbuttonstylezemn.bal
+SHA1-Digest: nbig7OfogGC4GIHrTW4ohHc5Iig=
+
+Name: assets/2-setting.png
+SHA1-Digest: 5ElaybdsPBUQ5gu06JJ4z6AqhCE=
+
+Name: res/drawable/icon.png
+SHA1-Digest: Xi/IZcNJ4PHuBGa18GjqDncnq4s=
+
+Name: assets/77.png
+SHA1-Digest: M0jtTo/V1BWjiIysdIDtjuqnA4o=
+
+Name: assets/7.png
+SHA1-Digest: ffRko6nlnLllk8U7MRuye65kKgc=
+
+Name: assets/2-about.png
+SHA1-Digest: DzVWExyxtKAwm9pt1CkDkZTzFAc=
+
+Name: assets/4-share1.png
+SHA1-Digest: S5NmGRlPwe8rlz+9/uqPpO6uBb8=
+
+Name: assets/belham.ttf
+SHA1-Digest: 2lUl6oaPMDe2uh34OMMVNx4iYy8=
+
+Name: assets/splash.jpg
+SHA1-Digest: d+Iu1jp25N1W7eY7qtNLe2Ii1Mo=
+
+Name: assets/button p1.png
+SHA1-Digest: RSHGV5uIP5+Pn4a3pbj6N+N5+mA=
+
+Name: res/anim/fade_in.xml
+SHA1-Digest: WdyT+fQGZ11JNIA1NUiXRJzjirQ=
+
+Name: assets/6-search.png
+SHA1-Digest: zR2zCQfEZgEpOUXc0y+zlZ+CYzI=
+
+Name: assets/bzar.ttf
+SHA1-Digest: B7/8NzAE636FVbicH6c+5Je6Ymg=
+
+Name: assets/12.pdf
+SHA1-Digest: DBqoL/E5ZdRNZ2H43DQwBi9qvpc=
+
+Name: assets/menu bank 5.jpg
+SHA1-Digest: x/LSfLi+Jh6FuLb0nB7RnWB4uHU=
+
+Name: assets/menu maraje.jpg
+SHA1-Digest: KX4F5fs9beG/rkt8t0dFj3pPOIA=
+
+Name: assets/3-home.png
+SHA1-Digest: 16Y3GUfEUrzZ0Cu81fY5iJCxhGY=
+
+Name: assets/3.pdf
+SHA1-Digest: 47fHu9ugiuGe0ymdC6/NHq3HYCs=
+
+Name: assets/msgbox3.png
+SHA1-Digest: A4sJT8HAkwNkRuonKj6UqTvJiAQ=
+
+Name: assets/000.png
+SHA1-Digest: ZgS8x19UIVcjBynnM7jSLN3mDbU=
+
+Name: assets/2-exit1.png
+SHA1-Digest: X3UDWx2u5OuFJjrppxE8YfA9/wU=
+
+Name: assets/5-home1.png
+SHA1-Digest: bBnphxbKYkjnECWupVrVW0XmPSE=
+
+Name: assets/6-home.png
+SHA1-Digest: 16Y3GUfEUrzZ0Cu81fY5iJCxhGY=
+
+Name: assets/help.png
+SHA1-Digest: hgU3RJdrcS87W7uAuzgXLxcW55s=
+
+Name: assets/7-btn-red.png
+SHA1-Digest: sluenLtMTEri+mYuDijIr6xf8J4=
+
+Name: assets/buttond.png
+SHA1-Digest: OF7WjbUeX42XgpbhP7+njlu/wJY=
+
+Name: assets/11.pdf
+SHA1-Digest: xb11W+VoO9YRR39FOIBqDwJNGuo=
+
+Name: res/values/attrs.xml
+SHA1-Digest: m8Tjn4o+rUayzIet9cpbeZKrqMQ=
+
+Name: assets/lbuttonmaraje.bal
+SHA1-Digest: T+kEXRIQOUFDLxbI+Oi41/xqeqk=
+
+Name: assets/2-1.png
+SHA1-Digest: NZFoC/8uzm6tVavkYedILJFQLlo=
+
+Name: assets/lbankspinner.bal
+SHA1-Digest: D3FeciotNfB2RB8ecEAI9DLHGmg=
+
+Name: assets/back e.jpg
+SHA1-Digest: IY0XZK8RefeCv1Pbxv1wruaAijY=
+
+Name: res/anim/file4.xml
+SHA1-Digest: XcuTYFuYWoiaQlz8n1HTmNxfoRo=
+
+Name: assets/3-list.png
+SHA1-Digest: qgQ8JOIkDLcoOvpzNnBEYhq73l4=
+
+Name: assets/18.pdf
+SHA1-Digest: o6WRsWeQrgpoDsNlBs7oAmupVpM=
+
+Name: assets/5.png
+SHA1-Digest: 3jVs6mv8NVVf3IpC20SmPgsGok8=
+
+Name: assets/msgbox1.png
+SHA1-Digest: cpLway0W0dewH+yl1zShh8b9rWs=
+
+Name: build.gradle
+SHA1-Digest: hjdX2lSUYjCJfrb7sO/M8j4y+dk=
+
+Name: assets/book.html
+SHA1-Digest: sjwQigjjCj9N7nrfw9PbxUWTzAw=
+
+Name: assets/9.pdf
+SHA1-Digest: fDTI2GWZPUy7a6YEoq8JSODmtr8=
+
+Name: assets/menu.bal
+SHA1-Digest: p1MLsOfLMLX+DPgfnrAlpwNMZUc=
+
+Name: assets/2-favorites1.png
+SHA1-Digest: x+jIAsl2llzyKmEQ5WbTHjz/oAI=
+
+Name: assets/2-search.png
+SHA1-Digest: CHQv9GMm0/K/BmjTlLIeKLN/cl0=
+
+Name: assets/7.pdf
+SHA1-Digest: tbBQDFrs0bQ6q2e8KLc+uCSOJz4=
+
+Name: assets/bjadidbd.ttf
+SHA1-Digest: ujzRrWeh/ErBExQxMmUAp0UFfO0=
+
+Name: assets/3-setting1.png
+SHA1-Digest: fZnGg0ESJrCg16BwSPaQ69yf100=
+
+Name: assets/lbank.bal
+SHA1-Digest: KR0V/0s6CGcs7O3ew+winKIKf98=
+
+Name: assets/lsm.bal
+SHA1-Digest: ROfPn+8XHvqhTaMlUkray0BTpDY=
+
+Name: assets/20.pdf
+SHA1-Digest: fBvuG9FV0Lz6bWKheA+U78DPB58=
+
+Name: assets/lhome.bal
+SHA1-Digest: XK+ZjnH6bWZwxMQBagxkslncDjQ=
+
+Name: res/values/ids.xml
+SHA1-Digest: ovgyMslZEyfF7IPEJmyIE3vLtcY=
+
+Name: assets/back.png
+SHA1-Digest: 40mffipE3dG4vBYt+/Tu4KMqrUg=
+
+Name: assets/menu bank 2.jpg
+SHA1-Digest: O+pUidLXSvOaYFZiPRuveixnRY4=
+
+Name: assets/btitrbd.ttf
+SHA1-Digest: ts7FgDrGhUYRi4Lno4qsXHrKb2Y=
+
+Name: assets/16.pdf
+SHA1-Digest: 51Sapuu8elsJ0AqNygyv02+mGBw=
+
+Name: assets/pic3.html
+SHA1-Digest: ikTU2xnWqZjRnF5yieC7Sh51LCA=
+
+Name: assets/pic6.html
+SHA1-Digest: H5M8hnfn501ErQFMSEQkwN3RWqk=
+
+Name: assets/lbuttonlayout.bal
+SHA1-Digest: QRvffNMLj1hodeEjPnkx9bZJsdc=
+
+Name: assets/3-search.png
+SHA1-Digest: 1ObfvKuouXbChQEBg5b0UwshIIY=
+
+Name: assets/3.png
+SHA1-Digest: IDeS0HjYBAWUo02684sg+0d5EHI=
+
+Name: assets/eskan.png
+SHA1-Digest: ivlxo9ZsEZvApbqcJ6LcZussWdw=
+
+Name: assets/button play.png
+SHA1-Digest: hOpvp0A8j+DpaxPYQRx7j01Y9f0=
+
+Name: res/anim/file2.xml
+SHA1-Digest: qTjJb/okJiYw8PKDPeN95yKs3RQ=
+
+Name: assets/4-favorites1.png
+SHA1-Digest: wWBiK4mjxqxqMC97/gmfdvcr0ig=
+
+Name: classes.dex
+SHA1-Digest: guFNX2kYkoboQAbk8VKZL87PFKg=
+
+Name: assets/menu4.jpg
+SHA1-Digest: pKcg2IuiHJcdgXLoBsY9YTWq9qA=
+

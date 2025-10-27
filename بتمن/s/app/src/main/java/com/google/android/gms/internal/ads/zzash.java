@@ -1,0 +1,58 @@
+package com.google.android.gms.internal.ads;
+
+import android.app.Activity;
+import android.content.Context;
+import android.content.Intent;
+import android.content.MutableContextWrapper;
+
+@zzadh
+/* loaded from: classes.dex */
+public final class zzash extends MutableContextWrapper {
+
+    /* renamed from: a, reason: collision with root package name */
+    private Activity f8324a;
+
+    /* renamed from: b, reason: collision with root package name */
+    private Context f8325b;
+
+    /* renamed from: c, reason: collision with root package name */
+    private Context f8326c;
+
+    public zzash(Context context) {
+        super(context);
+        setBaseContext(context);
+    }
+
+    public final Activity a() {
+        return this.f8324a;
+    }
+
+    public final Context b() {
+        return this.f8326c;
+    }
+
+    @Override // android.content.ContextWrapper, android.content.Context
+    public final Object getSystemService(String str) {
+        return this.f8326c.getSystemService(str);
+    }
+
+    @Override // android.content.MutableContextWrapper
+    public final void setBaseContext(Context context) {
+        Context applicationContext = context.getApplicationContext();
+        this.f8325b = applicationContext;
+        this.f8324a = context instanceof Activity ? (Activity) context : null;
+        this.f8326c = context;
+        super.setBaseContext(applicationContext);
+    }
+
+    @Override // android.content.ContextWrapper, android.content.Context
+    public final void startActivity(Intent intent) {
+        Activity activity = this.f8324a;
+        if (activity != null) {
+            activity.startActivity(intent);
+        } else {
+            intent.setFlags(268435456);
+            this.f8325b.startActivity(intent);
+        }
+    }
+}

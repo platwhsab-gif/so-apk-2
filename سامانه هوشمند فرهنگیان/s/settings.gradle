@@ -1,0 +1,3 @@
+rootProject.name = 'سامانه هوشمند فرهنگیان'
+
+include 'app'

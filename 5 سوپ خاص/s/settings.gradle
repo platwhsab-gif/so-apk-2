@@ -1,0 +1,3 @@
+rootProject.name = '50 سوپ خاص'
+
+include 'app'
